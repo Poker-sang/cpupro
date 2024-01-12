@@ -1,0 +1,21 @@
+# Vivado project outputs
+# Adapted from https://www.toptal.com/developers/gitignore/api/vivado
+# Keep the project, source sets, constraints, memory data and waveform settings.
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+xsim.dir/
+
+# Local run logs and journals
+*.jou
+*.log
+*.str
+*.wdb
+/webtalk*.xml
+/webtalk*.html
+/usage_statistics_webtalk.*
